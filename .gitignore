@@ -1,0 +1,6 @@
+node_modules/
+.env
+logs/
+queue/
+*.log
+.startup-self-test-*.tmp

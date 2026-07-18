@@ -1,0 +1,18 @@
+{
+  "name": "workpulse-biometric-bridge",
+  "version": "1.0.0",
+  "description": "Production-grade HTTP bridge and offline buffer for WorkPulse biometric synchronization.",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node src/app.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "winston": "^3.11.0",
+    "winston-daily-rotate-file": "^4.7.1"
+  }
+}
